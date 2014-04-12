@@ -16,7 +16,8 @@
 
 ## Deployment
 
-Amazon AWS Console for the event (ask for user name and password on site):  https://fintechathon.signin.aws.amazon.com/console 
+* Amazon AWS Console for the event (ask for user name and password on site):  https://fintechathon.signin.aws.amazon.com/console 
+* [SSH key to connect to instances](https://github.com/fintechathon/Documentation/blob/master/AWS/ssh-eu.pem)
 
 ## Packaging
 
