@@ -1,3 +1,8 @@
+## Whiteboards
+
+[[Boards Friday]]
+
+
 ## Reference documentation
 
 [[Ripple]]
