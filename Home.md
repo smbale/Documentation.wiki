@@ -12,6 +12,7 @@
 ## Presentations
 
 [Ripple presentation](https://github.com/fintechathon/Documentation/raw/master/Slides/RippleFinTechEvent.pdf)
+[Ripple Labs: Values, Purpose, Strategy](http://www.slideshare.net/ripplelabs/ripple-labs-values-purpose-strategy)
 
 ## Deployment
 
