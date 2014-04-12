@@ -7,6 +7,8 @@
 
 [[Ripple]]
 
+[[XIgnite]]
+
 ## Presentations
 
 [Ripple presentation](https://github.com/fintechathon/Documentation/raw/master/Slides/RippleFinTechEvent.pdf)
