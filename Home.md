@@ -1,8 +1,10 @@
 ## Reference documentation
 
+[[Ripple]]
+
+## Presentations
+
 [Ripple presentation](https://github.com/fintechathon/Documentation/blob/master/Slides/RippleFinTechEvent.pdf)
-
-
 
 ## Deployment
 
