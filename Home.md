@@ -9,7 +9,7 @@
 
 ## Presentations
 
-[Ripple presentation](https://github.com/fintechathon/Documentation/blob/master/Slides/RippleFinTechEvent.pdf)
+[Ripple presentation](https://github.com/fintechathon/Documentation/raw/master/Slides/RippleFinTechEvent.pdf)
 
 ## Deployment
 
