@@ -1,1 +1,1 @@
-![First](https://github.com/fintechathon/Documentation/blob/master/WhiteBoards/P1110929.JPG)
+![](https://github.com/fintechathon/Documentation/blob/master/WhiteBoards/P1110929.JPG)
