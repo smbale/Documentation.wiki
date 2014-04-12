@@ -1,15 +1,13 @@
 ## Whiteboards
 
-[[Boards Friday]]
+* [[Boards Friday]]
 
 
 ## Reference documentation
 
-[[Ripple]]
-
-[[XIgnite]]
-
-[[OpenBank]]
+* [[Ripple]]
+* [[XIgnite]]
+* [[OpenBank]]
 
 ## Presentations
 
